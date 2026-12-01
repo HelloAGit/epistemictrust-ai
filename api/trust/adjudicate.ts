@@ -20,8 +20,10 @@ export async function POST(request: Request) {
   const apiKey = providerName === 'anthropic' ? process.env.ANTHROPIC_API_KEY : process.env.OPENAI_API_KEY;
   const model = process.env.EVALUATION_MODEL;
   if (!apiKey?.trim() || !model?.trim()) return error('Provider credentials and model are required.', 503);
+  const signingSecret = process.env.ADJUDICATION_SIGNING_SECRET?.trim() ?? process.env.RATE_LIMIT_SECRET?.trim();
+  if (!signingSecret) return error('Server-side adjudication signing is unconfigured.', 503);
   return deterministicRoute(request, adjudicationInput, async input => {
-    if (input.role === 'synthesis' && !validPriorReceipts(input.previous, packetHash(input.packet), secret)) {
+    if (input.role === 'synthesis' && !validPriorReceipts(input.previous, packetHash(input.packet), signingSecret)) {
       return error('Synthesis requires four signed specialist results for this exact packet.', 400);
     }
     if (input.role !== 'synthesis' && input.previous.length) return error('Specialist roles take no prior results.', 400);
@@ -32,7 +34,7 @@ export async function POST(request: Request) {
     try {
       const { createModelProvider } = await import('../../src/lib/model-provider.js');
       return await adjudicate(input, createModelProvider(providerName, apiKey.trim(), model.trim()),
-        { provider: providerName, model: model.trim(), secret }, signal);
+        { provider: providerName, model: model.trim(), secret: signingSecret }, signal);
     } catch (cause) {
       if (signal.aborted) return error('Adjudication deadline reached.', 504);
       const providerStatus = cause && typeof cause === 'object' && 'statusCode' in cause ? cause.statusCode : undefined;

@@ -32,6 +32,8 @@ Geographic, perspective and publisher distributions use distinct cited excerpts,
 
 The browser runs the bounded calls sequentially, retains successful receipts when a later call fails, and offers resume and cancellation. Each call has a 24-second deadline, one agent step and no model tools. The body limit is 512 KiB to carry signed reports, while the evidence packet remains capped at 64 KiB. There are no automatic provider retries. Cancellation cannot guarantee that a submitted provider call avoids billing.
 
+Receipts use the server-only `ADJUDICATION_SIGNING_SECRET`, falling back to the existing `RATE_LIMIT_SECRET`. The operator bearer token cannot sign reports. Rotating the signing secret invalidates prior receipts.
+
 A synthesis report can be applied as model-assisted citation assessments and the index recalculated. Prior packets and agent reports remain in the session export for audit. Model assertions do not establish independently verified sources.
 
 ## Review and monitoring
