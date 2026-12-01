@@ -13,12 +13,16 @@ The dashboard includes:
 - **Decision Simulator** and **Benchmark Integrity** : expected-loss comparisons and deterministic benchmark-risk checks.
 - **Reports & Exports**:  JSON and CSV downloads, print support, and an integration contract example.
 - **Analytics**: browser-local model filters, calibration charts, and Brier-score comparisons. 
+- **Model Arena**: bounded live comparisons on labelled claims, with case inspection and JSON export.
+- **Evidence Studio**: a six-dimension trust rubric, grounding flags, interactive claim graph, provenance timeline, five specialist roles, source-removal sensitivity, local reviewer records and saved snapshot monitoring.
 
 ## Evaluation API
 
 The API provides `GET /api/health` and `POST /api/agent/evaluate`. The evaluation route accepts one of five types: `calibration`, `decision`, `consistency`, `evidence`, or `benchmark`. Calibration, decision, and benchmark evaluations run deterministically. Consistency and evidence use the Vercel AI SDK with OpenAI or Anthropic when configured. AI-generated assessments are limited to supplied input and are not independently verified.
 
-On Vercel, the evaluation route requires `EVALUATION_API_TOKEN`; keep the bearer token on a trusted server, never in the browser. Paid model calls are restricted to authenticated production requests and require the configured Vercel Firewall rate-limit rule. Health checks are public. The API does not persist evaluation state.
+On Vercel, billable evaluation routes require `EVALUATION_API_TOKEN`. Provider credentials remain server-side. The Arena and Evidence Studio accept an operator bearer token in memory and clear the input after use. Paid model calls are restricted to authenticated production requests and require the configured Vercel Firewall rate-limit rule. Health checks are public. The API does not persist evaluation state.
+
+Evidence Studio exposes `POST /api/trust/analyze` for deterministic packet analysis and `POST /api/trust/adjudicate` for a bounded specialist call. Its evidence index is a heuristic based on supplied assessments. Source existence, factual correctness and professional reviewer credentials require independent verification. See the [Evidence Studio methodology](docs/evidence-studio.md).
 
 ```sh
 # Local development; no token is required unless you configure one.
@@ -41,8 +45,11 @@ npm run dev
 
 Open http://127.0.0.1:3000. Run `npm test` for the tests and `npm run typecheck` for TypeScript checking. Model-backed evaluations need the environment variables described in the deployment guide.
 
+Run `npx playwright install chromium` and `npm run test:browser` for desktop and mobile workflow tests. An installed Chrome can be used by setting `PLAYWRIGHT_CHANNEL=chrome`.
+
 ## Documentation
 
 - [Architecture and dashboard inventory](docs/architecture.md)
 - [Deployment and environment configuration](docs/deployment.md)
 - [Evaluation methodology](docs/evaluation-methodology.md)
+- [Evidence Studio rubric and limitations](docs/evidence-studio.md)

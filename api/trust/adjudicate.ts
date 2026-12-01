@@ -33,6 +33,11 @@ export async function POST(request: Request) {
       const { createModelProvider } = await import('../../src/lib/model-provider.js');
       return await adjudicate(input, createModelProvider(providerName, apiKey.trim(), model.trim()),
         { provider: providerName, model: model.trim(), secret }, signal);
-    } catch { return error(signal.aborted ? 'Adjudication deadline reached.' : 'Agent response could not be validated.', signal.aborted ? 504 : 502); }
+    } catch (cause) {
+      if (signal.aborted) return error('Adjudication deadline reached.', 504);
+      const providerStatus = cause && typeof cause === 'object' && 'statusCode' in cause ? cause.statusCode : undefined;
+      if (providerStatus === 401 || providerStatus === 403) return error('The provider rejected its configured credentials.', 503);
+      return error('Agent response could not be validated.', 502);
+    }
   }, 524288);
 }
