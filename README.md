@@ -15,6 +15,7 @@ The dashboard includes:
 - **Analytics**: browser-local model filters, calibration charts, and Brier-score comparisons. 
 - **Model Arena**: bounded live comparisons on labelled claims, with case inspection and JSON export.
 - **Evidence Studio**: a six-dimension trust rubric, grounding flags, interactive claim graph, provenance timeline, five specialist roles, source-removal sensitivity, local reviewer records and saved snapshot monitoring.
+- **Tutorials**: eight guided lessons, a question-scoping builder, knowledge checks and five downloadable fictional practice packets.
 
 ## Evaluation API
 
@@ -53,3 +54,4 @@ Run `npx playwright install chromium` and `npm run test:browser` for desktop and
 - [Deployment and environment configuration](docs/deployment.md)
 - [Evaluation methodology](docs/evaluation-methodology.md)
 - [Evidence Studio rubric and limitations](docs/evidence-studio.md)
+- [Tutorial workflows and practice cases](docs/tutorials.md)

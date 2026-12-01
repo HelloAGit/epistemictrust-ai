@@ -16,6 +16,8 @@ const advanced = await readFile(new URL('../../public/advanced.js', import.meta.
 const arena = await readFile(new URL('../../public/arena.js', import.meta.url));
 const trust = await readFile(new URL('../../public/trust.js', import.meta.url));
 const trustExample = await readFile(new URL('../../public/trust-example.json', import.meta.url));
+const tutorials = await readFile(new URL('../../public/tutorials.js', import.meta.url));
+const tutorialExamples = await readFile(new URL('../../public/tutorial-examples.json', import.meta.url));
 const postRoutes = new Map([
   ['/api/agent/evaluate', POST],
   ['/api/calibration/analyze', calibration],
@@ -36,7 +38,11 @@ const server = createServer(async (incoming, outgoing) => {
       outgoing.writeHead(200, { 'Content-Type': 'application/json' }).end(trustExample);
       return;
     }
-    const scripts = { '/analytics.js': analytics, '/advanced.js': advanced, '/arena.js': arena, '/trust.js': trust };
+    if (url.pathname === '/tutorial-examples.json' && incoming.method === 'GET') {
+      outgoing.writeHead(200, { 'Content-Type': 'application/json' }).end(tutorialExamples);
+      return;
+    }
+    const scripts = { '/analytics.js': analytics, '/advanced.js': advanced, '/arena.js': arena, '/trust.js': trust, '/tutorials.js': tutorials };
     const script = scripts[url.pathname as keyof typeof scripts];
     if (script && incoming.method === 'GET') {
       outgoing.writeHead(200, { 'Content-Type': 'text/javascript; charset=utf-8' })

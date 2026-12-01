@@ -465,5 +465,19 @@
       'Specialist agents': renderAgents, 'Expert review': renderReview, Monitoring: renderMonitoring };
     renders[currentView]();
   }
+  window.openEvidenceTutorial = async (value, view = 'Trust score') => {
+    if (running) throw new Error('Finish or cancel the live agent run before opening a lesson.');
+    if (!views.includes(view)) throw new Error('Unknown evidence view.');
+    if (value) {
+      editor.value = JSON.stringify(value, null, 2);
+      imported = true;
+    } else if (!editor.value) {
+      await example();
+    }
+    currentView = view;
+    go('trust');
+    try { await analyze(); }
+    catch (error) { status.textContent = error.message; throw error; }
+  };
   render();
 })();
