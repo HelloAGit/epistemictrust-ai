@@ -35,6 +35,11 @@
   const editor = el('trustEditor');
   const historyKey = 'et_trust_snapshots_v1';
   const profilesKey = 'et_trust_reviewers_v1';
+  const badge = document.querySelector('.pill.demo');
+  const footer = document.querySelector('.sidebar-footer');
+  const footnote = document.querySelector('main .foot');
+  const originalFooter = footer.innerHTML;
+  const originalFootnote = footnote.textContent;
   let packet;
   let analysis;
   let currentView = 'Trust score';
@@ -45,6 +50,24 @@
   let running = false;
   let activePacketText = '';
   let imported = false;
+  function updateMode(tab) {
+    if (tab === 'trust') {
+      badge.textContent = packet?.origin === 'live' ? 'MODEL ASSISTED EVIDENCE'
+        : packet?.origin === 'user_supplied' ? 'USER SUPPLIED EVIDENCE' : 'SYNTHETIC EXAMPLE';
+      footer.textContent = 'Evidence review workspace. Source verification and reviewer credentials remain explicit in each report.';
+      footnote.textContent = 'EpistemicTrust AI · Evidence index and supplied-source review · Inspect coverage and verification status before using results.';
+    } else if (tab === 'arena') {
+      badge.textContent = 'LIVE EVALUATION';
+      footer.textContent = 'Model Arena. Configured providers and authenticated live runs. Results include any partial failures.';
+      footnote.textContent = 'EpistemicTrust AI · Live Model Arena · Keep model outputs and reference labels available for review.';
+    } else {
+      badge.textContent = 'SYNTHETIC DEMO DATA';
+      footer.innerHTML = originalFooter;
+      footnote.textContent = originalFootnote;
+    }
+  }
+  const baseGo = go;
+  go = tab => { baseGo(tab); updateMode(tab); };
   const readLocal = key => {
     try {
       const rows = JSON.parse(localStorage.getItem(key) ?? '[]');
@@ -140,6 +163,7 @@
       receipts = [];
     }
     packet = normalized; analysis = result; activePacketText = editor.value;
+    updateMode('trust');
     el('trustExport').disabled = false; el('trustSave').disabled = false;
     status.textContent = 'Analysis complete · ' + packet.origin + ' · ' + result.counts.claims + ' claims.';
     render();
