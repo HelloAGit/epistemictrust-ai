@@ -1,0 +1,352 @@
+{
+  "remote": {
+    "title": "Remote work and productivity",
+    "audience": "Business and knowledge work",
+    "packet": {
+      "question": "Does a fictional remote-work pilot support a general productivity conclusion?",
+      "answer": "The pilot recorded more completed tickets. Remote work improves productivity in every job.",
+      "model": "tutorial-demo",
+      "origin": "synthetic",
+      "sources": [
+        {
+          "id": "observation",
+          "title": "Fictional observation record",
+          "publisher": "Tutorial fixture team",
+          "excerpt": "A fictional support-team pilot recorded 30 completed tickets per day after changing its work arrangement, compared with 26 before. Ticket difficulty and team composition were not controlled.",
+          "publishedAt": "2026-10-15T00:00:00.000Z",
+          "retrievedAt": "2026-12-01T00:00:00.000Z",
+          "quality": 0.65,
+          "region": "Europe",
+          "perspective": "Observation",
+          "derivedFrom": []
+        },
+        {
+          "id": "critique",
+          "title": "Fictional limitations review",
+          "publisher": "Tutorial review team",
+          "excerpt": "The fictional pilot covers one support team. A concurrent change in ticket assignment could explain the difference. It cannot establish an effect across every job.",
+          "publishedAt": "2026-11-01T00:00:00.000Z",
+          "retrievedAt": "2026-12-01T00:00:00.000Z",
+          "quality": 0.8,
+          "region": "North America",
+          "perspective": "Critical review",
+          "derivedFrom": [
+            "observation"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "id": "observed",
+          "text": "The pilot recorded more completed tickets.",
+          "explanation": "This limited statement matches the supplied observation.",
+          "citations": [
+            "observation"
+          ],
+          "assessments": [
+            {
+              "sourceId": "observation",
+              "relation": "supports"
+            }
+          ]
+        },
+        {
+          "id": "overstated",
+          "text": "Remote work improves productivity in every job.",
+          "explanation": "The supplied critique identifies the unsupported inference.",
+          "citations": [
+            "critique"
+          ],
+          "assessments": [
+            {
+              "sourceId": "critique",
+              "relation": "contradicts"
+            }
+          ]
+        }
+      ],
+      "reviews": [],
+      "referenceOutcomes": []
+    }
+  },
+  "research": {
+    "title": "Association and causation",
+    "audience": "Researchers and students",
+    "packet": {
+      "question": "What conclusions follow from a fictional observational study?",
+      "answer": "The sample showed an association. Social media caused the observed symptoms.",
+      "model": "tutorial-demo",
+      "origin": "synthetic",
+      "sources": [
+        {
+          "id": "observation",
+          "title": "Fictional observation record",
+          "publisher": "Tutorial fixture team",
+          "excerpt": "A fictional observational sample recorded an association between self-reported social media use and symptom scores. No participants were randomly assigned.",
+          "publishedAt": "2026-10-15T00:00:00.000Z",
+          "retrievedAt": "2026-12-01T00:00:00.000Z",
+          "quality": 0.65,
+          "region": "Europe",
+          "perspective": "Observation",
+          "derivedFrom": []
+        },
+        {
+          "id": "critique",
+          "title": "Fictional limitations review",
+          "publisher": "Tutorial review team",
+          "excerpt": "The fictional study cannot distinguish the influence of prior symptoms, sleep patterns or other confounders. Its design does not establish a causal effect.",
+          "publishedAt": "2026-11-01T00:00:00.000Z",
+          "retrievedAt": "2026-12-01T00:00:00.000Z",
+          "quality": 0.8,
+          "region": "Asia",
+          "perspective": "Critical review",
+          "derivedFrom": [
+            "observation"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "id": "observed",
+          "text": "The sample showed an association.",
+          "explanation": "This limited statement matches the supplied observation.",
+          "citations": [
+            "observation"
+          ],
+          "assessments": [
+            {
+              "sourceId": "observation",
+              "relation": "supports"
+            }
+          ]
+        },
+        {
+          "id": "overstated",
+          "text": "Social media caused the observed symptoms.",
+          "explanation": "The supplied critique identifies the unsupported inference.",
+          "citations": [
+            "critique"
+          ],
+          "assessments": [
+            {
+              "sourceId": "critique",
+              "relation": "contradicts"
+            }
+          ]
+        }
+      ],
+      "reviews": [],
+      "referenceOutcomes": []
+    }
+  },
+  "healthcare": {
+    "title": "Interpreting a fictional trial",
+    "audience": "Healthcare researchers",
+    "packet": {
+      "question": "How far can a conclusion from a small fictional trial be generalised?",
+      "answer": "The fictional trial recorded a lower average score. The intervention benefits all patients.",
+      "model": "tutorial-demo",
+      "origin": "synthetic",
+      "sources": [
+        {
+          "id": "observation",
+          "title": "Fictional observation record",
+          "publisher": "Tutorial fixture team",
+          "excerpt": "A fictional six-participant trial recorded a lower mean symptom score at follow-up. This teaching example supplies no clinically validated treatment findings.",
+          "publishedAt": "2026-10-15T00:00:00.000Z",
+          "retrievedAt": "2026-12-01T00:00:00.000Z",
+          "quality": 0.65,
+          "region": "North America",
+          "perspective": "Observation",
+          "derivedFrom": []
+        },
+        {
+          "id": "critique",
+          "title": "Fictional limitations review",
+          "publisher": "Tutorial review team",
+          "excerpt": "The fictional trial is too limited to establish benefit in every patient group. Its results require independent study and clinical review.",
+          "publishedAt": "2026-11-01T00:00:00.000Z",
+          "retrievedAt": "2026-12-01T00:00:00.000Z",
+          "quality": 0.8,
+          "region": "Europe",
+          "perspective": "Critical review",
+          "derivedFrom": [
+            "observation"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "id": "observed",
+          "text": "The fictional trial recorded a lower average score.",
+          "explanation": "This limited statement matches the supplied observation.",
+          "citations": [
+            "observation"
+          ],
+          "assessments": [
+            {
+              "sourceId": "observation",
+              "relation": "supports"
+            }
+          ]
+        },
+        {
+          "id": "overstated",
+          "text": "The intervention benefits all patients.",
+          "explanation": "The supplied critique identifies the unsupported inference.",
+          "citations": [
+            "critique"
+          ],
+          "assessments": [
+            {
+              "sourceId": "critique",
+              "relation": "contradicts"
+            }
+          ]
+        }
+      ],
+      "reviews": [],
+      "referenceOutcomes": []
+    }
+  },
+  "policy": {
+    "title": "Evaluating a local policy trial",
+    "audience": "Policy analysts and journalists",
+    "packet": {
+      "question": "Does a fictional traffic trial establish effectiveness across cities?",
+      "answer": "Traffic counts fell during the trial. The policy will reduce traffic in every city.",
+      "model": "tutorial-demo",
+      "origin": "synthetic",
+      "sources": [
+        {
+          "id": "observation",
+          "title": "Fictional observation record",
+          "publisher": "Tutorial fixture team",
+          "excerpt": "A fictional city trial recorded fewer vehicles on the monitored streets during its observation period. Public transport capacity changed at the same time.",
+          "publishedAt": "2026-10-15T00:00:00.000Z",
+          "retrievedAt": "2026-12-01T00:00:00.000Z",
+          "quality": 0.65,
+          "region": "Europe",
+          "perspective": "Observation",
+          "derivedFrom": []
+        },
+        {
+          "id": "critique",
+          "title": "Fictional limitations review",
+          "publisher": "Tutorial review team",
+          "excerpt": "The fictional trial has no matched control city and only one geographic setting. It does not establish an effect in every city.",
+          "publishedAt": "2026-11-01T00:00:00.000Z",
+          "retrievedAt": "2026-12-01T00:00:00.000Z",
+          "quality": 0.8,
+          "region": "Asia",
+          "perspective": "Critical review",
+          "derivedFrom": [
+            "observation"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "id": "observed",
+          "text": "Traffic counts fell during the trial.",
+          "explanation": "This limited statement matches the supplied observation.",
+          "citations": [
+            "observation"
+          ],
+          "assessments": [
+            {
+              "sourceId": "observation",
+              "relation": "supports"
+            }
+          ]
+        },
+        {
+          "id": "overstated",
+          "text": "The policy will reduce traffic in every city.",
+          "explanation": "The supplied critique identifies the unsupported inference.",
+          "citations": [
+            "critique"
+          ],
+          "assessments": [
+            {
+              "sourceId": "critique",
+              "relation": "contradicts"
+            }
+          ]
+        }
+      ],
+      "reviews": [],
+      "referenceOutcomes": []
+    }
+  },
+  "retail": {
+    "title": "Checking an order status claim",
+    "audience": "Retail support and data analysts",
+    "packet": {
+      "question": "Does a fictional merchant record support the proposed customer reply?",
+      "answer": "The order record shows dispatch pending. The parcel has already been delivered.",
+      "model": "tutorial-demo",
+      "origin": "synthetic",
+      "sources": [
+        {
+          "id": "observation",
+          "title": "Fictional observation record",
+          "publisher": "Tutorial fixture team",
+          "excerpt": "Fictional order DEMO-17 is marked dispatch pending. The record contains no completed dispatch event.",
+          "publishedAt": "2026-10-15T00:00:00.000Z",
+          "retrievedAt": "2026-12-01T00:00:00.000Z",
+          "quality": 0.65,
+          "region": "Europe",
+          "perspective": "Observation",
+          "derivedFrom": []
+        },
+        {
+          "id": "critique",
+          "title": "Fictional limitations review",
+          "publisher": "Tutorial review team",
+          "excerpt": "The fictional fulfilment record contains no delivery scan. An internal note asking for expedited delivery is a request, not a completion event.",
+          "publishedAt": "2026-11-01T00:00:00.000Z",
+          "retrievedAt": "2026-12-01T00:00:00.000Z",
+          "quality": 0.8,
+          "region": "Europe",
+          "perspective": "Critical review",
+          "derivedFrom": [
+            "observation"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "id": "observed",
+          "text": "The order record shows dispatch pending.",
+          "explanation": "This limited statement matches the supplied observation.",
+          "citations": [
+            "observation"
+          ],
+          "assessments": [
+            {
+              "sourceId": "observation",
+              "relation": "supports"
+            }
+          ]
+        },
+        {
+          "id": "overstated",
+          "text": "The parcel has already been delivered.",
+          "explanation": "The supplied critique identifies the unsupported inference.",
+          "citations": [
+            "critique"
+          ],
+          "assessments": [
+            {
+              "sourceId": "critique",
+              "relation": "contradicts"
+            }
+          ]
+        }
+      ],
+      "reviews": [],
+      "referenceOutcomes": []
+    }
+  }
+}
