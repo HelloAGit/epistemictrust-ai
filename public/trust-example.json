@@ -1,0 +1,64 @@
+{
+  "question": "Does the fictional retail pilot justify a general productivity claim?",
+  "answer": "The pilot reduced handling time. The result applies to every retail team.",
+  "model": "demo-model",
+  "origin": "synthetic",
+  "sources": [
+    {
+      "id": "pilot",
+      "title": "Fictional retail pilot report",
+      "publisher": "Demo Research Team",
+      "excerpt": "In a 40-case pilot, median handling time fell from 10 to 8 minutes. The team used one workflow and no randomised control.",
+      "publishedAt": "2026-10-15T00:00:00.000Z",
+      "retrievedAt": "2026-11-30T00:00:00.000Z",
+      "quality": 0.65,
+      "region": "Europe",
+      "perspective": "Internal evaluation",
+      "derivedFrom": []
+    },
+    {
+      "id": "review",
+      "title": "Fictional independent review",
+      "publisher": "Demo Review Group",
+      "excerpt": "The single-workflow pilot does not establish that the effect transfers to other retail teams. Selection and task difficulty could explain the change.",
+      "publishedAt": "2026-11-01T00:00:00.000Z",
+      "quality": 0.8,
+      "region": "North America",
+      "perspective": "External critique",
+      "derivedFrom": [
+        "pilot"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The pilot reduced handling time.",
+      "explanation": "The pilot reports a time reduction, while the study design leaves causal attribution unresolved.",
+      "citations": [
+        "pilot"
+      ],
+      "assessments": [
+        {
+          "sourceId": "pilot",
+          "relation": "supports"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "The result applies to every retail team.",
+      "explanation": "The answer generalises beyond the pilot's sample.",
+      "citations": [
+        "review"
+      ],
+      "assessments": [
+        {
+          "sourceId": "review",
+          "relation": "contradicts"
+        }
+      ]
+    }
+  ],
+  "reviews": []
+}

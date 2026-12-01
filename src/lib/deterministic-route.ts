@@ -2,6 +2,7 @@ import { z } from 'zod';
 
 export async function deterministicRoute<T extends z.ZodType>(
   request: Request, schema: T, run: (input: z.output<T>) => unknown | Promise<unknown>,
+  maximumBytes = 65536,
 ) {
   const headers = { 'cache-control': 'no-store' };
   const reply = (value: unknown, status: number) => Response.json(value, { status, headers });
@@ -18,9 +19,9 @@ export async function deterministicRoute<T extends z.ZodType>(
       const { done, value } = await reader.read();
       if (done) break;
       bytes += value.length;
-      if (bytes > 65536) {
+      if (bytes > maximumBytes) {
         void reader.cancel().catch(() => {});
-        return reply({ error: 'Request exceeds 64 KiB' }, 413);
+        return reply({ error: 'Request exceeds ' + maximumBytes / 1024 + ' KiB' }, 413);
       }
       body += decoder.decode(value, { stream: true });
     }

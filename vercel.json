@@ -3,6 +3,9 @@
   "buildCommand": null,
   "outputDirectory": "public",
   "functions": {
+    "api/trust/adjudicate.ts": {
+      "maxDuration": 30
+    },
     "api/evaluations.ts": {
       "maxDuration": 30
     },
