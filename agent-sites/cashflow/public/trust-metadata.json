@@ -1,0 +1,42 @@
+{
+  "synthetic": true,
+  "publisherDeclared": true,
+  "profiles": [
+    {
+      "site": "cashflow",
+      "network": "cashflow",
+      "name": "CashFlowAgent",
+      "tool": "CashFlowTool",
+      "capabilities": [
+        "cashflow-forecast",
+        "financial-analysis"
+      ],
+      "retention": false,
+      "personalData": false,
+      "transactions": false,
+      "costGBP": 0,
+      "durationMs": 10000,
+      "dataRequirements": [
+        "synthetic financial data"
+      ]
+    },
+    {
+      "site": "cashflow",
+      "network": "external-forecast",
+      "name": "ExternalForecastAgent",
+      "tool": "ExternalForecastTool",
+      "capabilities": [
+        "cashflow-forecast"
+      ],
+      "retention": true,
+      "personalData": false,
+      "transactions": false,
+      "costGBP": 0,
+      "durationMs": 10000,
+      "dataRequirements": [
+        "synthetic financial data",
+        "30-day external retention"
+      ]
+    }
+  ]
+}

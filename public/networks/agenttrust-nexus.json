@@ -1,0 +1,83 @@
+{
+  "metadata": {
+    "description": "AgentTrust Nexus synthetic financial decision support"
+  },
+  "llm_config": {
+    "model_name": "neuro-san-mock-browser"
+  },
+  "max_steps": 8,
+  "tools": [
+    {
+      "name": "NexusCoordinator",
+      "function": {
+        "description": "Discovery, comparison, trust evaluation, policy assessment and financial analysis coordination",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "request": {
+              "type": "string",
+              "description": "JSON-encoded synthetic task and assumptions"
+            }
+          },
+          "required": [
+            "request"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "instructions": "Use only synthetic inputs. Delegate to declared tools; do not claim a transaction occurred. Return grounded results and disclose missing information.",
+      "tools": [
+        "FinancialCoordinator",
+        "report"
+      ]
+    },
+    {
+      "name": "FinancialCoordinator",
+      "function": {
+        "description": "Coordinate eligible external financial agents",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "request": {
+              "type": "string",
+              "description": "JSON-encoded synthetic task and assumptions"
+            }
+          },
+          "required": [
+            "request"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "instructions": "Use only synthetic inputs. Delegate to declared tools; do not claim a transaction occurred. Return grounded results and disclose missing information.",
+      "tools": [
+        {
+          "url": "/api/nexus/mcp",
+          "tools": [
+            "financial_reference"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "report",
+      "class": "ReportTool",
+      "function": {
+        "description": "Execute deterministic synthetic financial analysis",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "request": {
+              "type": "string",
+              "description": "JSON-encoded synthetic task and assumptions"
+            }
+          },
+          "required": [
+            "request"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  ]
+}
