@@ -10,4 +10,16 @@ After deployment verify HTTPS GET manifest and network JSON, CORS headers, worke
 
 Model-backed APIs remain disabled by default. Static agent projects require no credentials. Main preview serves the deterministic explanation path without credentials; protected live APIs need the documented server controls. Final verified deployment IDs and URLs are recorded in SESSION-REPORT.md when available.
 
-On 14 December 2026, the connected Vercel API returned HTTP 403 (no permission to create project) for all four requested new projects in the connected team. No project or deployment URL was returned and no production project was changed. A CLI fallback is being checked; do not treat these configured bundles as deployed.
+On 14 December 2026, the connected Vercel API returned HTTP 403 (no permission to create project) for all four requested new projects in the connected team. No project or deployment URL was returned and no production project was changed. The authenticated CLI fallback subsequently succeeded in creating the four projects. The first preview was then rejected with first_deployment_production: Vercel requires the initial deployment of each new project to be Production. This is pending explicit user approval; no deployment URL exists yet.
+
+
+## Configured projects
+
+| Project | Project ID | Root | Node |
+|---|---|---|---|
+| agenttrust-nexus | prj_h9LMNI9Ov3aUIpprZip5c8oSDSVa | repository root | 24.x |
+| nexus-accounting | prj_gX5WKvN3uA244F5MFzy7P2gD59sO | agent-sites/accounting | 24.x |
+| nexus-invoices | prj_Ww7yixFgUpW3Kyo3FQFBajnSVaML | agent-sites/invoices | 24.x |
+| nexus-cashflow | prj_JJIEiAyi1taIlFqRU2E90OnspEoJ | agent-sites/cashflow | 24.x |
+
+All belong to team_vq3VxBsyEbVGSQ3sQWA6y2La, the verified connected team. No Git repository is automatically linked and no existing production project is selected. Use explicit project IDs and scope; future source deployment must use the matching root settings. Do not follow the CLI's suggested --prod command until the user approves initial deployment to these new projects.
