@@ -1,1 +1,7 @@
-public/index.html -text
+* text=auto eol=lf
+public/runtime/** linguist-vendored whitespace=-blank-at-eol
+agent-sites/*/public/runtime/** linguist-vendored whitespace=-blank-at-eol
+public/nexus/*.js linguist-generated
+agent-sites/*/public/nexus/*.js linguist-generated
+public/financial-tools.js linguist-generated
+agent-sites/*/public/financial-tools.js linguist-generated
