@@ -1,0 +1,10 @@
+{
+  "currency": "GBP",
+  "openingCashBalance": 45000,
+  "expectedReceipts": 32000,
+  "supplierPayments": 18000,
+  "payroll": 14000,
+  "operatingExpenses": 7000,
+  "equipmentPurchase": 25000,
+  "minimumCashReserve": 15000
+}

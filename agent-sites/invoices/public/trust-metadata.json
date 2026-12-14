@@ -1,0 +1,24 @@
+{
+  "synthetic": true,
+  "publisherDeclared": true,
+  "profiles": [
+    {
+      "site": "invoices",
+      "network": "invoices",
+      "name": "InvoiceAgent",
+      "tool": "InvoiceTool",
+      "capabilities": [
+        "accounts-receivable",
+        "invoice-extraction"
+      ],
+      "retention": false,
+      "personalData": false,
+      "transactions": false,
+      "costGBP": 0,
+      "durationMs": 10000,
+      "dataRequirements": [
+        "synthetic financial data"
+      ]
+    }
+  ]
+}

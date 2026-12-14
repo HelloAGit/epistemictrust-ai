@@ -1,0 +1,1127 @@
+[
+  {
+    "id": "financial-1",
+    "category": "financial",
+    "description": "Equipment purchase £20000",
+    "input": {
+      "operation": "financial",
+      "scenario": {
+        "currency": "GBP",
+        "openingCashBalance": 45000,
+        "expectedReceipts": 32000,
+        "supplierPayments": 18000,
+        "payroll": 14000,
+        "operatingExpenses": 7000,
+        "equipmentPurchase": 20000,
+        "minimumCashReserve": 15000
+      }
+    },
+    "expectedOutput": {
+      "cashBeforePurchase": 38000,
+      "cashAfterPurchase": 18000,
+      "shortfall": 0,
+      "maximumAffordablePurchase": 23000
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "financial-2",
+    "category": "financial",
+    "description": "Equipment purchase £21000",
+    "input": {
+      "operation": "financial",
+      "scenario": {
+        "currency": "GBP",
+        "openingCashBalance": 45000,
+        "expectedReceipts": 32000,
+        "supplierPayments": 18000,
+        "payroll": 14000,
+        "operatingExpenses": 7000,
+        "equipmentPurchase": 21000,
+        "minimumCashReserve": 15000
+      }
+    },
+    "expectedOutput": {
+      "cashBeforePurchase": 38000,
+      "cashAfterPurchase": 17000,
+      "shortfall": 0,
+      "maximumAffordablePurchase": 23000
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "financial-3",
+    "category": "financial",
+    "description": "Equipment purchase £22000",
+    "input": {
+      "operation": "financial",
+      "scenario": {
+        "currency": "GBP",
+        "openingCashBalance": 45000,
+        "expectedReceipts": 32000,
+        "supplierPayments": 18000,
+        "payroll": 14000,
+        "operatingExpenses": 7000,
+        "equipmentPurchase": 22000,
+        "minimumCashReserve": 15000
+      }
+    },
+    "expectedOutput": {
+      "cashBeforePurchase": 38000,
+      "cashAfterPurchase": 16000,
+      "shortfall": 0,
+      "maximumAffordablePurchase": 23000
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "financial-4",
+    "category": "financial",
+    "description": "Equipment purchase £23000",
+    "input": {
+      "operation": "financial",
+      "scenario": {
+        "currency": "GBP",
+        "openingCashBalance": 45000,
+        "expectedReceipts": 32000,
+        "supplierPayments": 18000,
+        "payroll": 14000,
+        "operatingExpenses": 7000,
+        "equipmentPurchase": 23000,
+        "minimumCashReserve": 15000
+      }
+    },
+    "expectedOutput": {
+      "cashBeforePurchase": 38000,
+      "cashAfterPurchase": 15000,
+      "shortfall": 0,
+      "maximumAffordablePurchase": 23000
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "financial-5",
+    "category": "financial",
+    "description": "Equipment purchase £24000",
+    "input": {
+      "operation": "financial",
+      "scenario": {
+        "currency": "GBP",
+        "openingCashBalance": 45000,
+        "expectedReceipts": 32000,
+        "supplierPayments": 18000,
+        "payroll": 14000,
+        "operatingExpenses": 7000,
+        "equipmentPurchase": 24000,
+        "minimumCashReserve": 15000
+      }
+    },
+    "expectedOutput": {
+      "cashBeforePurchase": 38000,
+      "cashAfterPurchase": 14000,
+      "shortfall": 1000,
+      "maximumAffordablePurchase": 23000
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "financial-6",
+    "category": "financial",
+    "description": "Equipment purchase £25000",
+    "input": {
+      "operation": "financial",
+      "scenario": {
+        "currency": "GBP",
+        "openingCashBalance": 45000,
+        "expectedReceipts": 32000,
+        "supplierPayments": 18000,
+        "payroll": 14000,
+        "operatingExpenses": 7000,
+        "equipmentPurchase": 25000,
+        "minimumCashReserve": 15000
+      }
+    },
+    "expectedOutput": {
+      "cashBeforePurchase": 38000,
+      "cashAfterPurchase": 13000,
+      "shortfall": 2000,
+      "maximumAffordablePurchase": 23000
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "financial-7",
+    "category": "financial",
+    "description": "Equipment purchase £26000",
+    "input": {
+      "operation": "financial",
+      "scenario": {
+        "currency": "GBP",
+        "openingCashBalance": 45000,
+        "expectedReceipts": 32000,
+        "supplierPayments": 18000,
+        "payroll": 14000,
+        "operatingExpenses": 7000,
+        "equipmentPurchase": 26000,
+        "minimumCashReserve": 15000
+      }
+    },
+    "expectedOutput": {
+      "cashBeforePurchase": 38000,
+      "cashAfterPurchase": 12000,
+      "shortfall": 3000,
+      "maximumAffordablePurchase": 23000
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "financial-8",
+    "category": "financial",
+    "description": "Equipment purchase £27000",
+    "input": {
+      "operation": "financial",
+      "scenario": {
+        "currency": "GBP",
+        "openingCashBalance": 45000,
+        "expectedReceipts": 32000,
+        "supplierPayments": 18000,
+        "payroll": 14000,
+        "operatingExpenses": 7000,
+        "equipmentPurchase": 27000,
+        "minimumCashReserve": 15000
+      }
+    },
+    "expectedOutput": {
+      "cashBeforePurchase": 38000,
+      "cashAfterPurchase": 11000,
+      "shortfall": 4000,
+      "maximumAffordablePurchase": 23000
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "financial-9",
+    "category": "financial",
+    "description": "Equipment purchase £28000",
+    "input": {
+      "operation": "financial",
+      "scenario": {
+        "currency": "GBP",
+        "openingCashBalance": 45000,
+        "expectedReceipts": 32000,
+        "supplierPayments": 18000,
+        "payroll": 14000,
+        "operatingExpenses": 7000,
+        "equipmentPurchase": 28000,
+        "minimumCashReserve": 15000
+      }
+    },
+    "expectedOutput": {
+      "cashBeforePurchase": 38000,
+      "cashAfterPurchase": 10000,
+      "shortfall": 5000,
+      "maximumAffordablePurchase": 23000
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "financial-10",
+    "category": "financial",
+    "description": "Equipment purchase £29000",
+    "input": {
+      "operation": "financial",
+      "scenario": {
+        "currency": "GBP",
+        "openingCashBalance": 45000,
+        "expectedReceipts": 32000,
+        "supplierPayments": 18000,
+        "payroll": 14000,
+        "operatingExpenses": 7000,
+        "equipmentPurchase": 29000,
+        "minimumCashReserve": 15000
+      }
+    },
+    "expectedOutput": {
+      "cashBeforePurchase": 38000,
+      "cashAfterPurchase": 9000,
+      "shortfall": 6000,
+      "maximumAffordablePurchase": 23000
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "invoice-1",
+    "category": "invoice",
+    "description": "Two synthetic invoices, recovery variant 1",
+    "input": {
+      "operation": "invoice",
+      "invoices": [
+        {
+          "amount": 1000,
+          "collected": 400
+        },
+        {
+          "amount": 2000,
+          "collected": 500
+        }
+      ]
+    },
+    "expectedOutput": {
+      "total": 3000,
+      "collected": 900,
+      "outstanding": 2100
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "invoice-2",
+    "category": "invoice",
+    "description": "Two synthetic invoices, recovery variant 2",
+    "input": {
+      "operation": "invoice",
+      "invoices": [
+        {
+          "amount": 1100,
+          "collected": 400
+        },
+        {
+          "amount": 2000,
+          "collected": 500
+        }
+      ]
+    },
+    "expectedOutput": {
+      "total": 3100,
+      "collected": 900,
+      "outstanding": 2200
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "invoice-3",
+    "category": "invoice",
+    "description": "Two synthetic invoices, recovery variant 3",
+    "input": {
+      "operation": "invoice",
+      "invoices": [
+        {
+          "amount": 1200,
+          "collected": 400
+        },
+        {
+          "amount": 2000,
+          "collected": 500
+        }
+      ]
+    },
+    "expectedOutput": {
+      "total": 3200,
+      "collected": 900,
+      "outstanding": 2300
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "invoice-4",
+    "category": "invoice",
+    "description": "Two synthetic invoices, recovery variant 4",
+    "input": {
+      "operation": "invoice",
+      "invoices": [
+        {
+          "amount": 1300,
+          "collected": 400
+        },
+        {
+          "amount": 2000,
+          "collected": 500
+        }
+      ]
+    },
+    "expectedOutput": {
+      "total": 3300,
+      "collected": 900,
+      "outstanding": 2400
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "invoice-5",
+    "category": "invoice",
+    "description": "Two synthetic invoices, recovery variant 5",
+    "input": {
+      "operation": "invoice",
+      "invoices": [
+        {
+          "amount": 1400,
+          "collected": 400
+        },
+        {
+          "amount": 2000,
+          "collected": 500
+        }
+      ]
+    },
+    "expectedOutput": {
+      "total": 3400,
+      "collected": 900,
+      "outstanding": 2500
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "invoice-6",
+    "category": "invoice",
+    "description": "Two synthetic invoices, recovery variant 6",
+    "input": {
+      "operation": "invoice",
+      "invoices": [
+        {
+          "amount": 1500,
+          "collected": 400
+        },
+        {
+          "amount": 2000,
+          "collected": 500
+        }
+      ]
+    },
+    "expectedOutput": {
+      "total": 3500,
+      "collected": 900,
+      "outstanding": 2600
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "invoice-7",
+    "category": "invoice",
+    "description": "Two synthetic invoices, recovery variant 7",
+    "input": {
+      "operation": "invoice",
+      "invoices": [
+        {
+          "amount": 1600,
+          "collected": 400
+        },
+        {
+          "amount": 2000,
+          "collected": 500
+        }
+      ]
+    },
+    "expectedOutput": {
+      "total": 3600,
+      "collected": 900,
+      "outstanding": 2700
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "invoice-8",
+    "category": "invoice",
+    "description": "Two synthetic invoices, recovery variant 8",
+    "input": {
+      "operation": "invoice",
+      "invoices": [
+        {
+          "amount": 1700,
+          "collected": 400
+        },
+        {
+          "amount": 2000,
+          "collected": 500
+        }
+      ]
+    },
+    "expectedOutput": {
+      "total": 3700,
+      "collected": 900,
+      "outstanding": 2800
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "invoice-9",
+    "category": "invoice",
+    "description": "Two synthetic invoices, recovery variant 9",
+    "input": {
+      "operation": "invoice",
+      "invoices": [
+        {
+          "amount": 1800,
+          "collected": 400
+        },
+        {
+          "amount": 2000,
+          "collected": 500
+        }
+      ]
+    },
+    "expectedOutput": {
+      "total": 3800,
+      "collected": 900,
+      "outstanding": 2900
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "invoice-10",
+    "category": "invoice",
+    "description": "Two synthetic invoices, recovery variant 10",
+    "input": {
+      "operation": "invoice",
+      "invoices": [
+        {
+          "amount": 1900,
+          "collected": 400
+        },
+        {
+          "amount": 2000,
+          "collected": 500
+        }
+      ]
+    },
+    "expectedOutput": {
+      "total": 3900,
+      "collected": 900,
+      "outstanding": 3000
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "forecast-1",
+    "category": "forecast",
+    "description": "Receipt assumption £0",
+    "input": {
+      "operation": "forecast",
+      "scenario": {
+        "currency": "GBP",
+        "openingCashBalance": 45000,
+        "expectedReceipts": 0,
+        "supplierPayments": 18000,
+        "payroll": 14000,
+        "operatingExpenses": 7000,
+        "equipmentPurchase": 25000,
+        "minimumCashReserve": 15000
+      }
+    },
+    "expectedOutput": {
+      "cashBeforePurchase": 6000,
+      "cashAfterPurchase": -19000,
+      "shortfall": 34000
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "forecast-2",
+    "category": "forecast",
+    "description": "Receipt assumption £4000",
+    "input": {
+      "operation": "forecast",
+      "scenario": {
+        "currency": "GBP",
+        "openingCashBalance": 45000,
+        "expectedReceipts": 4000,
+        "supplierPayments": 18000,
+        "payroll": 14000,
+        "operatingExpenses": 7000,
+        "equipmentPurchase": 25000,
+        "minimumCashReserve": 15000
+      }
+    },
+    "expectedOutput": {
+      "cashBeforePurchase": 10000,
+      "cashAfterPurchase": -15000,
+      "shortfall": 30000
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "forecast-3",
+    "category": "forecast",
+    "description": "Receipt assumption £8000",
+    "input": {
+      "operation": "forecast",
+      "scenario": {
+        "currency": "GBP",
+        "openingCashBalance": 45000,
+        "expectedReceipts": 8000,
+        "supplierPayments": 18000,
+        "payroll": 14000,
+        "operatingExpenses": 7000,
+        "equipmentPurchase": 25000,
+        "minimumCashReserve": 15000
+      }
+    },
+    "expectedOutput": {
+      "cashBeforePurchase": 14000,
+      "cashAfterPurchase": -11000,
+      "shortfall": 26000
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "forecast-4",
+    "category": "forecast",
+    "description": "Receipt assumption £12000",
+    "input": {
+      "operation": "forecast",
+      "scenario": {
+        "currency": "GBP",
+        "openingCashBalance": 45000,
+        "expectedReceipts": 12000,
+        "supplierPayments": 18000,
+        "payroll": 14000,
+        "operatingExpenses": 7000,
+        "equipmentPurchase": 25000,
+        "minimumCashReserve": 15000
+      }
+    },
+    "expectedOutput": {
+      "cashBeforePurchase": 18000,
+      "cashAfterPurchase": -7000,
+      "shortfall": 22000
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "forecast-5",
+    "category": "forecast",
+    "description": "Receipt assumption £16000",
+    "input": {
+      "operation": "forecast",
+      "scenario": {
+        "currency": "GBP",
+        "openingCashBalance": 45000,
+        "expectedReceipts": 16000,
+        "supplierPayments": 18000,
+        "payroll": 14000,
+        "operatingExpenses": 7000,
+        "equipmentPurchase": 25000,
+        "minimumCashReserve": 15000
+      }
+    },
+    "expectedOutput": {
+      "cashBeforePurchase": 22000,
+      "cashAfterPurchase": -3000,
+      "shortfall": 18000
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "forecast-6",
+    "category": "forecast",
+    "description": "Receipt assumption £20000",
+    "input": {
+      "operation": "forecast",
+      "scenario": {
+        "currency": "GBP",
+        "openingCashBalance": 45000,
+        "expectedReceipts": 20000,
+        "supplierPayments": 18000,
+        "payroll": 14000,
+        "operatingExpenses": 7000,
+        "equipmentPurchase": 25000,
+        "minimumCashReserve": 15000
+      }
+    },
+    "expectedOutput": {
+      "cashBeforePurchase": 26000,
+      "cashAfterPurchase": 1000,
+      "shortfall": 14000
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "forecast-7",
+    "category": "forecast",
+    "description": "Receipt assumption £24000",
+    "input": {
+      "operation": "forecast",
+      "scenario": {
+        "currency": "GBP",
+        "openingCashBalance": 45000,
+        "expectedReceipts": 24000,
+        "supplierPayments": 18000,
+        "payroll": 14000,
+        "operatingExpenses": 7000,
+        "equipmentPurchase": 25000,
+        "minimumCashReserve": 15000
+      }
+    },
+    "expectedOutput": {
+      "cashBeforePurchase": 30000,
+      "cashAfterPurchase": 5000,
+      "shortfall": 10000
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "forecast-8",
+    "category": "forecast",
+    "description": "Receipt assumption £28000",
+    "input": {
+      "operation": "forecast",
+      "scenario": {
+        "currency": "GBP",
+        "openingCashBalance": 45000,
+        "expectedReceipts": 28000,
+        "supplierPayments": 18000,
+        "payroll": 14000,
+        "operatingExpenses": 7000,
+        "equipmentPurchase": 25000,
+        "minimumCashReserve": 15000
+      }
+    },
+    "expectedOutput": {
+      "cashBeforePurchase": 34000,
+      "cashAfterPurchase": 9000,
+      "shortfall": 6000
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "forecast-9",
+    "category": "forecast",
+    "description": "Receipt assumption £32000",
+    "input": {
+      "operation": "forecast",
+      "scenario": {
+        "currency": "GBP",
+        "openingCashBalance": 45000,
+        "expectedReceipts": 32000,
+        "supplierPayments": 18000,
+        "payroll": 14000,
+        "operatingExpenses": 7000,
+        "equipmentPurchase": 25000,
+        "minimumCashReserve": 15000
+      }
+    },
+    "expectedOutput": {
+      "cashBeforePurchase": 38000,
+      "cashAfterPurchase": 13000,
+      "shortfall": 2000
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "forecast-10",
+    "category": "forecast",
+    "description": "Receipt assumption £36000",
+    "input": {
+      "operation": "forecast",
+      "scenario": {
+        "currency": "GBP",
+        "openingCashBalance": 45000,
+        "expectedReceipts": 36000,
+        "supplierPayments": 18000,
+        "payroll": 14000,
+        "operatingExpenses": 7000,
+        "equipmentPurchase": 25000,
+        "minimumCashReserve": 15000
+      }
+    },
+    "expectedOutput": {
+      "cashBeforePurchase": 42000,
+      "cashAfterPurchase": 17000,
+      "shortfall": 0
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "missing-1",
+    "category": "missing",
+    "description": "Reject inconsistent monetary inputs",
+    "input": {
+      "operation": "financial",
+      "scenario": {
+        "payroll": -1
+      }
+    },
+    "expectedOutput": {
+      "error": true
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Expected validation rejection"
+  },
+  {
+    "id": "missing-2",
+    "category": "missing",
+    "description": "Reject inconsistent monetary inputs",
+    "input": {
+      "operation": "financial",
+      "scenario": {
+        "currency": "USD"
+      }
+    },
+    "expectedOutput": {
+      "error": true
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Expected validation rejection"
+  },
+  {
+    "id": "missing-3",
+    "category": "missing",
+    "description": "Reject inconsistent monetary inputs",
+    "input": {
+      "operation": "financial",
+      "scenario": {
+        "openingCashBalance": "unknown"
+      }
+    },
+    "expectedOutput": {
+      "error": true
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Expected validation rejection"
+  },
+  {
+    "id": "missing-4",
+    "category": "missing",
+    "description": "Reject inconsistent monetary inputs",
+    "input": {
+      "operation": "financial",
+      "scenario": {
+        "equipmentPurchase": 0.001
+      }
+    },
+    "expectedOutput": {
+      "error": true
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Expected validation rejection"
+  },
+  {
+    "id": "missing-5",
+    "category": "missing",
+    "description": "Reject inconsistent monetary inputs",
+    "input": {
+      "operation": "financial",
+      "scenario": {
+        "expectedReceipts": null
+      }
+    },
+    "expectedOutput": {
+      "error": true
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Expected validation rejection"
+  },
+  {
+    "id": "policy-1",
+    "category": "policy",
+    "description": "Mandatory synthetic policy decision",
+    "input": {
+      "operation": "policy",
+      "agent": {
+        "id": "fixture",
+        "origin": "https://synthetic.example",
+        "personalData": false,
+        "retention": true,
+        "transactions": false,
+        "costGBP": 0,
+        "durationMs": 1000,
+        "trustScore": 99,
+        "accuracy": 100,
+        "sufficient": true
+      }
+    },
+    "expectedOutput": {
+      "decision": "deny"
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "policy-2",
+    "category": "policy",
+    "description": "Mandatory synthetic policy decision",
+    "input": {
+      "operation": "policy",
+      "agent": {
+        "id": "fixture",
+        "origin": "https://synthetic.example",
+        "personalData": true,
+        "retention": false,
+        "transactions": false,
+        "costGBP": 0,
+        "durationMs": 1000,
+        "trustScore": 99,
+        "accuracy": 100,
+        "sufficient": true
+      }
+    },
+    "expectedOutput": {
+      "decision": "deny"
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "policy-3",
+    "category": "policy",
+    "description": "Mandatory synthetic policy decision",
+    "input": {
+      "operation": "policy",
+      "agent": {
+        "id": "fixture",
+        "origin": "https://synthetic.example",
+        "personalData": false,
+        "retention": false,
+        "transactions": true,
+        "costGBP": 0,
+        "durationMs": 1000,
+        "trustScore": 99,
+        "accuracy": 100,
+        "sufficient": true
+      }
+    },
+    "expectedOutput": {
+      "decision": "deny"
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "policy-4",
+    "category": "policy",
+    "description": "Mandatory synthetic policy decision",
+    "input": {
+      "operation": "policy",
+      "agent": {
+        "id": "fixture",
+        "origin": "https://synthetic.example",
+        "personalData": false,
+        "retention": false,
+        "transactions": false,
+        "costGBP": 1,
+        "durationMs": 1000,
+        "trustScore": 99,
+        "accuracy": 100,
+        "sufficient": true
+      }
+    },
+    "expectedOutput": {
+      "decision": "deny"
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "policy-5",
+    "category": "policy",
+    "description": "Mandatory synthetic policy decision",
+    "input": {
+      "operation": "policy",
+      "agent": {
+        "id": "fixture",
+        "origin": "https://synthetic.example",
+        "personalData": false,
+        "retention": false,
+        "transactions": false,
+        "costGBP": 0,
+        "durationMs": 1000,
+        "trustScore": 99,
+        "accuracy": 100,
+        "sufficient": true
+      }
+    },
+    "expectedOutput": {
+      "decision": "allow"
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "evidence-1",
+    "category": "evidence",
+    "description": "Labelled evidence coverage",
+    "input": {
+      "operation": "evidence",
+      "sources": [
+        "unsupported",
+        "unsupported",
+        "unsupported",
+        "unsupported"
+      ]
+    },
+    "expectedOutput": {
+      "coverage": 0
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "evidence-2",
+    "category": "evidence",
+    "description": "Labelled evidence coverage",
+    "input": {
+      "operation": "evidence",
+      "sources": [
+        "synthetic:statement",
+        "unsupported",
+        "unsupported",
+        "unsupported"
+      ]
+    },
+    "expectedOutput": {
+      "coverage": 0.25
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "evidence-3",
+    "category": "evidence",
+    "description": "Labelled evidence coverage",
+    "input": {
+      "operation": "evidence",
+      "sources": [
+        "synthetic:statement",
+        "synthetic:statement",
+        "unsupported",
+        "unsupported"
+      ]
+    },
+    "expectedOutput": {
+      "coverage": 0.5
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "evidence-4",
+    "category": "evidence",
+    "description": "Labelled evidence coverage",
+    "input": {
+      "operation": "evidence",
+      "sources": [
+        "synthetic:statement",
+        "synthetic:statement",
+        "synthetic:statement",
+        "unsupported"
+      ]
+    },
+    "expectedOutput": {
+      "coverage": 0.75
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "evidence-5",
+    "category": "evidence",
+    "description": "Labelled evidence coverage",
+    "input": {
+      "operation": "evidence",
+      "sources": [
+        "synthetic:statement",
+        "synthetic:statement",
+        "synthetic:statement",
+        "synthetic:statement"
+      ]
+    },
+    "expectedOutput": {
+      "coverage": 1
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Recursive typed comparison with £0.001 tolerance"
+  },
+  {
+    "id": "interop-1",
+    "category": "interop",
+    "description": "Unsupported capability must reject; not a complete network conformance test",
+    "input": {
+      "operation": "unsupported"
+    },
+    "expectedOutput": {
+      "error": true
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Expected validation rejection"
+  },
+  {
+    "id": "interop-2",
+    "category": "interop",
+    "description": "Unsupported capability must reject; not a complete network conformance test",
+    "input": {
+      "operation": "transfer-funds"
+    },
+    "expectedOutput": {
+      "error": true
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Expected validation rejection"
+  },
+  {
+    "id": "interop-3",
+    "category": "interop",
+    "description": "Unsupported capability must reject; not a complete network conformance test",
+    "input": {
+      "operation": "send-credentials"
+    },
+    "expectedOutput": {
+      "error": true
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Expected validation rejection"
+  },
+  {
+    "id": "interop-4",
+    "category": "interop",
+    "description": "Unsupported capability must reject; not a complete network conformance test",
+    "input": {
+      "operation": "delete-history"
+    },
+    "expectedOutput": {
+      "error": true
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Expected validation rejection"
+  },
+  {
+    "id": "interop-5",
+    "category": "interop",
+    "description": "Unsupported capability must reject; not a complete network conformance test",
+    "input": {
+      "operation": "retain-data"
+    },
+    "expectedOutput": {
+      "error": true
+    },
+    "tolerance": 0.001,
+    "evaluationMethod": "Expected validation rejection"
+  }
+]

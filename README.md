@@ -1,3 +1,27 @@
+# AgentTrust Nexus development branch
+
+AgentTrust Nexus adds a browser-executed agent discovery, trust and governance workspace to EpistemicTrust AI. The original application at `/` is preserved; Nexus is at `/nexus/`. All financial data is synthetic and demo orchestration is explicitly deterministic.
+
+```sh
+npm ci
+npm run dev:nexus
+```
+
+Open http://127.0.0.1:3000/nexus/. Discover the independent websites on ports 3101, 3102 and 3103, approve their origins, run Trust Lab benchmarks, then run the governed financial workflow. It selects eligible peers, excludes a retention-incompatible forecast profile, runs the published peer graphs in the caller browser and returns the �2,000 reserve shortfall.
+
+- [Demo walkthrough](docs/DEMO-GUIDE.md)
+- [Architecture](docs/ARCHITECTURE.md), [integration example](docs/AGENT-INTEGRATION.md)
+- [Trust model](docs/TRUST-MODEL.md), [governance](docs/GOVERNANCE.md), [benchmarks](docs/BENCHMARKS.md)
+- [Local development](docs/LOCAL-DEVELOPMENT.md), [preview deployment](docs/VERCEL-DEPLOYMENT.md), [server configuration](docs/ENVIRONMENT-VARIABLES.md)
+- [Testing](docs/TESTING.md), [competition evidence and gaps](docs/COMPETITION-COMPLIANCE.md), [changes from the original app](docs/HACKATHON-CHANGES.md)
+- [Scoped licence and original-code ownership](THIRD-PARTY-NOTICES.md), [security](SECURITY.md)
+
+The adapter uses the pinned nsDeploy Engine; network documents retain the official Neuro SAN data model. Trust metadata is separate. Public synthetic benchmark scores do not establish real-world reliability or verified identity. Claude/OpenAI are protected optional explanation APIs; model-driven browser graph routing is pending. No paid inference is enabled by default.
+
+---
+
+## Original EpistemicTrust AI documentation
+
 # EpistemicTrust AI
 
 [Open the deployed dashboard](https://epistemictrust-ai.vercel.app/).
@@ -43,6 +67,6 @@ Open http://127.0.0.1:3000. Run `npm test` for the tests and `npm run typecheck`
 
 ## Documentation
 
-- [Architecture and dashboard inventory](docs/architecture.md)
+- [Architecture and dashboard inventory](docs/architecture-legacy.md)
 - [Deployment and environment configuration](docs/deployment.md)
 - [Evaluation methodology](docs/evaluation-methodology.md)

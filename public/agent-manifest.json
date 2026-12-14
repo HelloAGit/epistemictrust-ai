@@ -1,0 +1,30 @@
+{
+  "brand": "AgentTrust Nexus",
+  "networks": [
+    {
+      "name": "agenttrust-nexus",
+      "front_man": "NexusCoordinator",
+      "hocon": "./networks/agenttrust-nexus.json",
+      "description": "Discover, evaluate, govern and coordinate financial agents with local audit reporting"
+    }
+  ],
+  "llm_router": {
+    "base_url": "browser://mock",
+    "mock": true
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "open",
+    "deny_origins": []
+  },
+  "coded_tools": {
+    "bundle": "./financial-tools.js",
+    "integrity": "sha384-3YhrRRZimpHkpzUpdVZRq8gRntO+lIG7QCd9EjA/8nTKQIqRvcfF2c6MDWCgecP7"
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": true,
+    "direct_byok": false
+  }
+}

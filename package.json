@@ -9,17 +9,24 @@
   "scripts": {
     "test": "tsc --outDir dist --noEmit false && node --test dist/src/tests/*.test.js",
     "typecheck": "tsc --noEmit",
-    "dev": "tsc --outDir dist --noEmit false && node --env-file-if-exists=.env dist/src/dev.js"
+    "dev": "npm run build && tsc --outDir dist --noEmit false && node --env-file-if-exists=.env dist/src/dev.js",
+    "build": "node scripts/datasets.mjs && node scripts/build.mjs",
+    "dev:nexus": "npm run build && tsc --outDir dist --noEmit false && node --env-file-if-exists=.env dist/src/dev.js --nexus",
+    "test:browser": "playwright test",
+    "test:runtime": "node --test tests/runtime.test.mjs"
   },
   "dependencies": {
     "@ai-sdk/anthropic": "^3.0.142",
     "@ai-sdk/openai": "^3.0.0",
     "@vercel/firewall": "^1.2.6",
     "ai": "^6.0.0",
+    "ajv": "^8.20.0",
     "zod": "^4.0.0"
   },
   "devDependencies": {
+    "@playwright/test": "^1.65.2",
     "@types/node": "^24.0.0",
+    "esbuild": "^0.28.2",
     "typescript": "^5.9.0"
   }
 }
