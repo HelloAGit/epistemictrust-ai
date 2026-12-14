@@ -42,3 +42,7 @@ Official deadline: 11 January 2027 16:00 UTC. Internal target: 8 January. Existi
 | Human-narrated video, screenshots, registration and final submission | Pending | owner action; actual local screenshot captured |
 
 Passing local tests demonstrates the supported deterministic profile, not complete general-purpose MVP conformance. The official specification remains the source of truth. No live AI reasoning, identity verification or production reliability is inferred from deterministic fixtures.
+
+### Remaining product gaps
+
+The UI provides structured scenario editing; free-form task interpretation and model-driven task decomposition are not wired into browser graph execution. Trust/policy modules are reusable but are not separate universally callable public agent networks. Benchmark histories can be inspected, but automated regression trend charts and general third-party benchmark adapters remain pending. Finance profiles share a deterministic operation module. The supported runtime rejects action modules and REST toolbox definitions, and resolves JSON only. Public HTTPS interoperability is unverified until separate previews can be created. These gaps mean the entire requested definition of done is not yet satisfied.

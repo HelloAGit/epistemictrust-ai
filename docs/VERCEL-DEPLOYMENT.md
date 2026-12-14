@@ -9,3 +9,5 @@ Use feature/agenttrust-nexus for previews. Do not create Git-linked projects usi
 After deployment verify HTTPS GET manifest and network JSON, CORS headers, worker CSP and a complete browser workflow across the actual preview origins. Add preview URLs through Settings. Deployment protection may prevent public cross-origin fetches; report that boundary instead of bypassing it or claiming conformance. Owner review is needed before removing protection or publishing a final competition URL.
 
 Model-backed APIs remain disabled by default. Static agent projects require no credentials. Main preview serves the deterministic explanation path without credentials; protected live APIs need the documented server controls. Final verified deployment IDs and URLs are recorded in SESSION-REPORT.md when available.
+
+On 14 December 2026, the connected Vercel API returned HTTP 403 (no permission to create project) for all four requested new projects in the connected team. No project or deployment URL was returned and no production project was changed. A CLI fallback is being checked; do not treat these configured bundles as deployed.

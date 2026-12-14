@@ -52,3 +52,11 @@ test('invalid external manifests produce clear errors and mobile layout fits', a
   await page.goto('/nexus/'); await page.locator('nav').getByRole('button', { name: 'Agent Explorer' }).click(); await page.getByLabel('Website base URL or exact network URL').fill('http://127.0.0.1:3101'); await page.getByRole('button', { name: 'Discover website', exact: true }).click(); await page.getByRole('button', { name: 'Approve contact' }).click(); await expect(page.locator('#notice')).toContainText('Invalid manifest');
   await page.setViewportSize({ width: 390, height: 844 }); await page.locator('nav').getByRole('button', { name: 'Financial Workspace' }).click(); expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
+test('all three independent agent websites run their own functional browser interface', async ({ page }) => {
+  for (const port of [3101, 3102, 3103]) {
+    await page.goto(`http://127.0.0.1:${port}/`);
+    await page.getByRole('button', { name: 'Run synthetic analysis' }).click();
+    await expect(page.locator('#result')).toContainText('"shortfall": 2000');
+  }
+  await page.getByLabel('Network').selectOption('external-forecast'); await page.getByRole('button', { name: 'Run synthetic analysis' }).click(); await expect(page.locator('#result')).toContainText('ExternalForecastAgent');
+});
