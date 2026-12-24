@@ -1,0 +1,11 @@
+# Experimental trust model
+
+Seven-factor score, 0–100: accuracy .25, calibration .15, consistency .15, evidence .15, historical policy adherence .15, reliability .10 and interoperability .05. Weights must be finite, nonnegative and sum to one within 1e-9. Scores must be finite in [0,100], with a positive sample count. Every metric includes source and sample size. Contributions are score × weight.
+
+Missing metrics have score null, contribute zero, and reduce weighted evidence coverage. Missing weights are never redistributed. No positive-weight metric may be missing or have fewer than five observations for a rated classification. With no observed metrics the score itself is null. Classification is Unrated until sufficient, then High ≥90, Moderate ≥75, Limited ≥60, Low <60. This minimum is a demonstration rule, not statistical proof of sufficiency.
+
+Task accuracy is observed benchmark success rate, separately from the original calibration classifier's threshold accuracy. Brier = mean(p−y)². Calibration quality normalises to 100×(1−Brier); five-bin ECE and observed success are displayed separately. The deterministic tool declares confidence 1, so these measurements do not establish LLM calibration. Repeated exact-output agreement (five executions) gives consistency; standard deviation is separately available for numeric experiments.
+
+Evidence quality uses labelled synthetic-source coverage, not a live source-authenticity check. Policy adherence measures the five synthetic policy fixtures, not enterprise operational history. Reliability is observed successful or correctly rejected execution rate. Median and nearest-rank p95 latency, n and a Wilson 95% completion interval are available. Expected invalid input rejections count as completed when observed.
+
+Interoperability benchmark fixtures test unsupported capabilities and validation, not general network conformance. Actual cross-origin composition is tested separately in Playwright. No verified publisher identity, signed provenance, representative holdout set, third-party audit or longitudinal live model sample is available. All confidence labels apply to the labelled synthetic evaluation only. A 100 does not warrant production deployment or permission to violate policy.

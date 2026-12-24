@@ -1,0 +1,24 @@
+{
+  "synthetic": true,
+  "publisherDeclared": true,
+  "profiles": [
+    {
+      "site": "accounting",
+      "network": "ledger",
+      "name": "LedgerAgent",
+      "tool": "LedgerTool",
+      "capabilities": [
+        "financial-statements",
+        "financial-analysis"
+      ],
+      "retention": false,
+      "personalData": false,
+      "transactions": false,
+      "costGBP": 0,
+      "durationMs": 10000,
+      "dataRequirements": [
+        "synthetic financial data"
+      ]
+    }
+  ]
+}

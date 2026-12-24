@@ -1,0 +1,16 @@
+{
+  "invoices": [
+    {
+      "id": "SYN-001",
+      "amount": 20000,
+      "collected": 0
+    },
+    {
+      "id": "SYN-002",
+      "amount": 12000,
+      "collected": 0
+    }
+  ],
+  "expectedReceipts": 32000,
+  "synthetic": true
+}
