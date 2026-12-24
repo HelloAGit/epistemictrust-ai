@@ -60,3 +60,20 @@ test('all three independent agent websites run their own functional browser inte
   }
   await page.getByLabel('Network').selectOption('external-forecast'); await page.getByRole('button', { name: 'Run synthetic analysis' }).click(); await expect(page.locator('#result')).toContainText('ExternalForecastAgent');
 });
+
+test('purchase question previews locally and needs explicit application', async ({ page }) => {
+  await page.goto('/nexus/');
+  await page.locator('nav').getByRole('button', { name: 'Financial Workspace' }).click();
+  const task = page.locator('#task');
+  await task.fill('Can we afford £22,000 with a £16,000 reserve?');
+  await task.press('Enter');
+  await expect(page.locator('#review')).toContainText('shortfall £0.00');
+  await expect(page.locator('#s-equipmentPurchase')).toHaveValue('25000');
+  await page.locator('#apply-task').click();
+  await expect(page.locator('#s-minimumCashReserve')).toHaveValue('16000');
+  await expect(page.getByRole('heading', { name: /Can we afford £22,000/ })).toBeVisible();
+  await task.fill('Can we afford £1,00 with a £2 reserve?');
+  await task.press('Enter');
+  await expect(page.locator('#apply-task')).toBeHidden();
+  await expect(page.locator('#s-equipmentPurchase')).toHaveValue('22000');
+});

@@ -6,3 +6,7 @@ All AgentTrust Nexus code in src/nexus, src/trust, src/governance, src/financial
 
 Specification source: cognizant-ai-labs/agentic-web commit bbd9712293abd9cb47142a9da3a5a60f4d977c56. Profile 0.3, 18 November 2026.
 Browser runtime source: cognizant-ai-lab/nsdeploy commit 7c5b905aa347780515a13e5ed7f4dc979800149e.
+
+## 24 December 2026
+
+Financial Workspace accepts a constrained local question such as “Can we afford £22,000 with a £16,000 reserve?” Review the preview and apply it to recalculate. This replaces unsaved form edits and clears the previous decision report. Agent execution remains a separate action. The heading follows the applied amounts. Run npm run build to regenerate browser bundles. General model-driven interpretation remains pending.
